@@ -1,7 +1,7 @@
 # How can a company let auditors see its on-chain payments but hide them from competitors?
 
-Author: Anzoro
-Research snapshot: December 13, 2026
+Author: Anzoro                 
+Research snapshot: December 13, 2026                          
 Methods: Comparative documentation review and empirical on-chain analysis
 **Networks:** Rayls Public Chain mainnet baseline and Enygma Public testnet pilot.
 >
