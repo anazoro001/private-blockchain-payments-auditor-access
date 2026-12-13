@@ -1,0 +1,86 @@
+{
+  "shield_events": 19,
+  "unshield_events": 5,
+  "fee_events": 9,
+  "unshields_with_0_exact_earlier_shield": 5,
+  "unshields_with_1_exact_earlier_shield": 0,
+  "unshields_with_2plus_exact_earlier_shields": 0,
+  "unshields_whose_recipient_also_shielded_earlier": 0,
+  "distinct_fee_amounts": 3,
+  "fee_amount_counts_top": [
+    [
+      [
+        "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+        154560000000000000000
+      ],
+      5
+    ],
+    [
+      [
+        "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+        82800000000000000000
+      ],
+      3
+    ],
+    [
+      [
+        "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+        126960000000000000000
+      ],
+      1
+    ]
+  ],
+  "median_blocks_between_same_address_shield_and_unshield": null,
+  "completeness": {
+    "0x0000...0400": {
+      "net_flow_from_logs": 13085900000000000000,
+      "balance_on_chain": 1298644586573566084783,
+      "match": false,
+      "diff": 1285558686573566084783
+    },
+    "0x07e1...17ea": {
+      "net_flow_from_logs": 3453536200000000000000,
+      "balance_on_chain": 81708319306335498569919,
+      "match": false,
+      "diff": 78254783106335498569919
+    }
+  },
+  "raw_logs_by_contract": {
+    "0x07e1...17ea": 22,
+    "0x0000...0400": 11
+  },
+  "skipped_non_3topic_logs": 0,
+  "positive_controls": {
+    "shield": [
+      [
+        "shield",
+        "3.3333"
+      ],
+      [
+        "fee",
+        "154.56"
+      ]
+    ],
+    "send": [
+      [
+        "fee",
+        "82.8"
+      ]
+    ],
+    "unshield": [
+      [
+        "unshield",
+        "0.5432"
+      ]
+    ]
+  },
+  "scanned_blocks": [
+    21567375,
+    28305799
+  ],
+  "chain_id": 7295799,
+  "by_token": {
+    "RLS 0x07e1...17ea": 22,
+    "USDr 0x0000...0400": 11
+  }
+}
