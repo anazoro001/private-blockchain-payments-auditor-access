@@ -2,7 +2,7 @@
 
 Author: Anzoro                 
 Research snapshot: December 13, 2026                          
-Methods: Comparative documentation review and empirical on-chain analysis
+Methods: Comparative documentation review and empirical on-chain analysis                               
 **Networks:** Rayls Public Chain mainnet baseline and Enygma Public testnet pilot.
 >
 > **Disclosure.** Independent community research by a participant in the Rayls ambassador program. Not financial or legal advice, and no product here is endorsed. Claims marked *tested* are drawn from the read-only RPC captures described below; claims marked *documented* are taken from the linked project documentation. These checks are limited to the transactions and encodings specified.
