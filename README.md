@@ -191,7 +191,7 @@ Network members and hub validators can see which institutions take part in a tra
 
 Public shielding and unshielding expose token, amount and address information. An observer could try to match deposits and withdrawals using those details.
 
-I ran a read-only scan of ERC-20 `Transfer` logs involving the Enygma Public SharedVault. The scan covered blocks 21,567,375–28,304,506 and returned 33 candidate vault-related transfers. The direction of a transfer alone was not enough to confirm whether it was a shield, unshield or fee.
+I ran a read-only scan of ERC-20 `Transfer` logs involving the Enygma Public SharedVault. The scan covered blocks 21,567,375–28,305,799 and returned 33 candidate vault-related transfers. The direction of a transfer alone was not enough to confirm whether it was a shield, unshield or fee.
 
 I could not validate coverage of the vault's full history. I therefore do not report correlation statistics from this sample or draw conclusions about whether shields and unshields can be linked.
 
